@@ -1,5 +1,5 @@
 {
-  "build": 2,
-  "version": "2.4.0",
-  "notes": "O app agora se atualiza por aqui. Também chegaram a versão para Android TV e a transmissão para TVs comuns (DLNA)."
+  "build": 3,
+  "version": "2.5.0",
+  "notes": "Add-ons: botão Receber do Mac no Android e na TV, para trazer seus add-ons sem digitar os links."
 }
