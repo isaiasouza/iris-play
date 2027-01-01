@@ -1,5 +1,5 @@
 {
-  "build": 6,
-  "version": "2.7.1",
-  "notes": "iPhone, iPad e Mac: filtros da lista legíveis, e o catálogo guarda a posição quando você volta de um título."
+  "build": 7,
+  "version": "2.7.2",
+  "notes": "Transmitir para a TV pelo botão do player: a TV da sala, que antes era recusada, agora recebe o vídeo. Se a TV falhar, o filme continua no aparelho de onde parou."
 }
