@@ -1,5 +1,5 @@
 {
-  "build": 7,
-  "version": "2.7.2",
-  "notes": "Transmitir para a TV pelo botão do player: a TV da sala, que antes era recusada, agora recebe o vídeo. Se a TV falhar, o filme continua no aparelho de onde parou."
+  "build": 8,
+  "version": "2.8.0",
+  "notes": "Catálogo com filtros de tipo, lista, gênero e ano. O controle da TV pausa e continua o vídeo também no app, que segue transmitindo com a tela bloqueada. O idioma escolhido não volta mais para o inglês ao passar para a TV. Áudio que vem em arquivo separado aparece no menu. Ao desbloquear, imagem e som voltam juntos."
 }
