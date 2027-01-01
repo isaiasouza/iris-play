@@ -1,5 +1,5 @@
 {
-  "build": 3,
-  "version": "2.5.0",
-  "notes": "Add-ons: botão Receber do Mac no Android e na TV, para trazer seus add-ons sem digitar os links."
+  "build": 4,
+  "version": "2.6.0",
+  "notes": "Android e TV: seus add-ons já vêm no app. Digite seu código uma única vez e eles entram sozinhos."
 }
