@@ -1,5 +1,5 @@
 {
-  "build": 4,
-  "version": "2.6.0",
-  "notes": "Android e TV: seus add-ons já vêm no app. Digite seu código uma única vez e eles entram sozinhos."
+  "build": 5,
+  "version": "2.7.0",
+  "notes": "Android: visual novo no celular. Três capas por linha, fontes mais fáceis de ler, vídeo antes das legendas e Ajustes mais compactos."
 }
